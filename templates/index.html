@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Creative Voice Studio</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>LinkedIn Creative Voice Studio</h1>
+      <p class="lead">Generate posts that mimic your style instead of sounding generic.</p>
+
+      <section class="grid">
+        <form id="studio-form" class="card">
+          <label>Topic<input name="topic" required placeholder="Ex: Building better design systems" /></label>
+          <label>Audience<input name="audience" required placeholder="Ex: Product managers and designers" /></label>
+          <label>Goal<input name="goal" required placeholder="Ex: Start discussion and gather feedback" /></label>
+
+          <label>Preferred tone
+            <select name="tone">
+              <option value="conversational">Conversational</option>
+              <option value="bold">Bold</option>
+              <option value="warm">Warm</option>
+              <option value="analytical">Analytical</option>
+            </select>
+          </label>
+
+          <label>Post structure
+            <select name="structure">
+              <option value="hook-story-lesson-cta">Hook → Story → Lesson → CTA</option>
+              <option value="problem-solution">Problem → Solution</option>
+              <option value="insight-list">Insight list</option>
+            </select>
+          </label>
+
+          <label>Emoji level
+            <select name="emojiLevel">
+              <option value="none">None</option>
+              <option value="light" selected>Light</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+
+          <label>Learning pace
+            <select name="pace">
+              <option value="step_by_step" selected>Step by step</option>
+              <option value="fast">Fast</option>
+              <option value="reflective">Reflective</option>
+            </select>
+          </label>
+
+          <label>Your writing sample
+            <textarea name="writingSample" rows="6" placeholder="Paste a post or paragraph you wrote. The app extracts your recurring style markers."></textarea>
+          </label>
+
+          <button type="submit">Create personalized post</button>
+        </form>
+
+        <section class="card output">
+          <h2>Generated Post</h2>
+          <pre id="result">Fill the form and submit to generate your post.</pre>
+          <h3>Detected style profile</h3>
+          <pre id="profile">No profile yet.</pre>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
